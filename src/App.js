@@ -29,7 +29,7 @@ function submitHandler(event)
     <div className='flex flex-col items-center mt-2 bg-slate-500'>
       <form onSubmit={submitHandler}>
 
-        <label>First name</label>
+        <label htmlFor='firstName'>First name</label>
         <br/>
         <input 
         type="text"
@@ -43,7 +43,7 @@ function submitHandler(event)
         <br/>
 
 
-        <label>last name</label>
+        <label htmlFor='lastName'>last name</label>
         <br/>
         <input
         type='text'
@@ -57,7 +57,7 @@ function submitHandler(event)
         <br/>
 
 
-        <label>Email Address</label>
+        <label htmlFor='email'>Email Address</label>
         <br/>
         <input
         type='text'
@@ -70,7 +70,7 @@ function submitHandler(event)
          <br/>
 
 
-        <label>Country</label>
+        <label htmlFor='country'>Country</label>
         <br/>
         <select
         name='country'
@@ -87,7 +87,7 @@ function submitHandler(event)
         <br/>
 
 
-        <label>street Address</label>
+        <label htmlFor='streetAddress'>street Address</label>
         <br/>
         <input
         type='text'
@@ -101,7 +101,7 @@ function submitHandler(event)
         <br/>
 
 
-        <labe>City</labe>
+        <label htmlFor='city'>City</label>
         <br/>
         <input
         type='text'
@@ -115,7 +115,7 @@ function submitHandler(event)
         <br/>
 
 
-        <label>State</label>
+        <label htmlFor='state'>State</label>
         <br/>
         <input
         type='text'
@@ -129,7 +129,7 @@ function submitHandler(event)
         <br/>
 
 
-        <label>Postal Code</label>
+        <label htmlFor='postalCode'>Postal Code</label>
         <br/>
         <input
         type='text'
@@ -170,7 +170,7 @@ function submitHandler(event)
             onChange={changeHandler}
             />
           <div>
-            <label>Candidates</label>
+            <label htmlFor='candidates'>Candidates</label>
             <p>Get notified when a candidate applies for a job.</p>
           </div>
           </div>
@@ -185,7 +185,7 @@ function submitHandler(event)
             onChange={changeHandler}
             />
             <div>
-              <label>Offers</label>
+              <label htmlFor='offers'>Offers</label>
               <p>Get notified when a candidate accepts or rejects an offer.</p>
             </div>
           </div>
@@ -205,7 +205,7 @@ function submitHandler(event)
           value='Everything'
           onChange={changeHandler}
           />
-          <label>Everything</label>
+          <label htmlFor='notifications'>Everything</label>
 
 
           <br/>
@@ -216,7 +216,7 @@ function submitHandler(event)
           value='Same as email'
           onChange={changeHandler}
           />
-          <label>Same as Email</label>
+          <label htmlFor='notifications'>Same as Email</label>
 
 
           <br/>
@@ -227,7 +227,7 @@ function submitHandler(event)
           value='No push Notifications'
           onChange={changeHandler}
           />
-          <label>No Push Notifications</label>
+          <label htmlFor='notifications'>No Push Notifications</label>
 
 
         </feildset>
